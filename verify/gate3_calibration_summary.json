@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-12-03T21:52:58.569947+00:00",
+  "elapsed_seconds": 210.2,
+  "n_real_wd_cadences": 499,
+  "mean_dr4_baseline_yr": 5.226,
+  "flip_test_nonvar_n": 499,
+  "flip_test_nonvar_fp": 0,
+  "flip_test_nonvar_fp_rate": 0.0,
+  "uninjected_nonvar_dip_n": 0,
+  "flip_test_prefilter_eval_n": 4037,
+  "flip_test_prefilter_fp": 223,
+  "shuffled_lc_trials": 1000,
+  "shuffled_lc_fp": 0,
+  "completeness_summary_boxcar_d25": {
+    "0.5": 0.005,
+    "2.0": 0.01,
+    "7.0": 0.015,
+    "30.0": 0.11,
+    "100.0": 0.59,
+    "365.0": 0.915,
+    "730.0": 0.815
+  },
+  "completeness_summary_boxcar_d50": {
+    "0.5": 0.005,
+    "2.0": 0.0,
+    "7.0": 0.025,
+    "30.0": 0.16,
+    "100.0": 0.595,
+    "365.0": 0.97,
+    "730.0": 0.835
+  }
+}

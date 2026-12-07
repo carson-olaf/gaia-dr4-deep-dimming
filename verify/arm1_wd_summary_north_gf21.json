@@ -1,0 +1,14 @@
+{
+  "footprint": "north_gf21",
+  "dec_range": [
+    -30.0,
+    90.05
+  ],
+  "executed_utc": "2026-12-03T22:02:51.008351+00:00",
+  "elapsed_seconds": 483.8,
+  "n_parent_wd": 86532,
+  "n_in_varisummary": 16259,
+  "n_dip_prefilter": 142,
+  "n_raw_detected": 51,
+  "n_survived_instrumental": 23
+}

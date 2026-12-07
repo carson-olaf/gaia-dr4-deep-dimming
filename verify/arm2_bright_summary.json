@@ -1,0 +1,9 @@
+{
+  "arm": "arm2_bright_disk_dippers",
+  "executed_utc": "2026-12-03T21:59:25.730883+00:00",
+  "elapsed_seconds": 287.8,
+  "n_prefilter_total": 2207,
+  "n_evaluated": 463,
+  "n_raw_detected": 344,
+  "n_survived_all_gates": 296
+}

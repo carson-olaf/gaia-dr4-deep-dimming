@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Gaia DR4 Deep-Dimming White-Dwarf Search (2014.6-2020.1)"
+message: "If you use these candidate catalogs, ruled-out tables, or pipeline scripts, please cite this release and acknowledge ESA Gaia DR4."
+type: dataset
+authors:
+  - family-names: Olafson
+    given-names: Carson
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/carson-olaf/gaia-dr4-deep-dimming"
+license: "MIT"
+keywords:
+  - astronomy
+  - white dwarfs
+  - Gaia DR4
+  - planetary debris
+  - time-domain photometry
+  - deep dimming

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaia-dr4-deep-dimming"
+version = "1.0.0"
+description = "Reproducible multi-band search for deep episodic dimming in Gaia DR4 white-dwarf epoch photometry (2014.6-2020.1)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Carson Olafson" }]
+dependencies = [
+  "astropy>=6.0",
+  "duckdb>=1.0",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyarrow>=15.0",
+  "pyyaml>=6.0",
+  "requests>=2.31",
+  "scipy>=1.11",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]

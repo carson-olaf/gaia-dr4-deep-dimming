@@ -1,0 +1,14 @@
+{
+  "footprint": "south30_gf21_rest",
+  "dec_range": [
+    -90.05,
+    -30.0
+  ],
+  "executed_utc": "2026-12-03T21:54:47.229136+00:00",
+  "elapsed_seconds": 365.6,
+  "n_parent_wd": 24363,
+  "n_in_varisummary": 5200,
+  "n_dip_prefilter": 41,
+  "n_raw_detected": 9,
+  "n_survived_instrumental": 5
+}

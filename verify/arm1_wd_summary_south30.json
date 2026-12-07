@@ -1,0 +1,15 @@
+{
+  "footprint": "south30",
+  "dec_range": [
+    -90.0,
+    -30.0
+  ],
+  "executed_utc": "2026-12-03T21:58:47.003353+00:00",
+  "elapsed_seconds": 259.6,
+  "n_parent_wd": 10293,
+  "n_dip_prefilter": 4037,
+  "n_flip_prefilter": 1981,
+  "n_epoch_evaluated": 4037,
+  "n_raw_detected": 157,
+  "n_survived_instrumental": 2
+}
