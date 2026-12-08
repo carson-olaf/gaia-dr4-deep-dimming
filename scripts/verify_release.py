@@ -94,6 +94,26 @@ def verify_candidates_and_ruled_out() -> None:
     print(f"[OK] 4 Silver WDs cross-checked against corroborated_survivors.csv & dossier; RULED_OUT.csv ({len(ruled)} rows, 0 overlap)")
 
 
+def verify_archival_followup() -> None:
+    followup = json.loads((ROOT / "verify/archival_followup_summary.json").read_text(encoding="utf-8"))
+    cands = followup["candidates"]
+    expected_sids = {"5266565932888683904", "5411745104625657344", "1211746751082986880", "2212797391765189760"}
+    assert set(cands.keys()) == expected_sids, f"Archival followup keys mismatch: {set(cands.keys())}"
+    for sid, entry in cands.items():
+        falsif = entry["falsification_check"]
+        assert falsif["falsification_triggered_ge2_flat"] is False, f"Falsification triggered on {sid}"
+        assert entry["sparcl_spectroscopy"]["n_spectra_within_7p2_arcsec"] == 0, f"Unexpected SPARCL spectrum on {sid}"
+    j0646 = cands["5266565932888683904"]["falsification_check"]
+    assert j0646["n_in_core_dip_window_5d"] == 5 and j0646["n_in_window_dq_zero_verified"] == 5, "Expected 5/5 DQ=0 core-window DECam frames on J0646-7107"
+    assert j0646["n_in_window_confirmed_dim_ge0p20mag_5sig"] == 5, "Expected 5 confirmed >=5sig DECam dip frames on J0646-7107"
+    j0954 = cands["5411745104625657344"]["falsification_check"]
+    assert j0954["n_in_core_dip_window_5d"] == 5 and j0954["n_in_near_dip_window_20d"] == 7, "Expected 5 core + 2 near-window epochs on J0954-4540"
+    assert j0954["n_in_window_dq_zero_verified"] == 6, "Expected 6/7 DQ=0/flags=0 epochs on J0954-4540"
+    assert j0954["n_in_window_confirmed_dim_ge0p20mag_5sig"] == 5, "Expected 5 confirmed >=5sig DECam+SkyMapper dip epochs on J0954-4540"
+    assert (ROOT / "figures/silver_multitelescope_confirmation.png").exists(), "Missing multi-telescope confirmation figure"
+    print("[OK] Archival DECam/SkyMapper/PS1/SPARCL verification summary & confirmation figure validated (0 falsification triggers)")
+
+
 def verify_syntax() -> None:
     py_files = sorted((ROOT / "src").glob("*.py")) + sorted((ROOT / "scripts").glob("*.py"))
     for p in py_files:
@@ -105,6 +125,7 @@ def main() -> None:
     verify_checksums()
     verify_controls_and_calibration()
     verify_candidates_and_ruled_out()
+    verify_archival_followup()
     verify_syntax()
     print("ALL RELEASE INTEGRITY CHECKS PASSED.")
 
