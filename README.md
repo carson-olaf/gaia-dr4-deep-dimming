@@ -126,4 +126,6 @@ PYTHONPATH=. python3 scripts/09_make_multitelescope_figure.py
 
 **AI-Assisted Tooling:** Large language model coding assistants were used to help draft pipeline code, run independent checks on raw epoch photometry, and edit documentation. All scientific methodology, candidate selection, verification of quantitative claims against Gaia DR4 data products, and release decisions were reviewed and remain the sole responsibility of the author.
 
+**Thanks:** James Guillochon ([@guillochon](https://github.com/guillochon)) contributed the archival DSS plate photometry in [`plates/`](plates/README.md) ([#1](https://github.com/carson-olaf/gaia-dr4-deep-dimming/pull/1)).
+
 **License & Gaia DR4 Acknowledgement:** Code is licensed under **MIT**; derived catalogs, verification artifacts, and figures are licensed under **CC-BY-4.0** (see [`LICENSE`](LICENSE) and [`CITATION.cff`](CITATION.cff)). This work makes use of data from the European Space Agency (ESA) mission [Gaia](https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC).

@@ -17,16 +17,21 @@ median in a 10-20 arcsec annulus. Instrumental magnitude m = -2.5 log10(sum).
 
 Calibration (local, per plate). The comparison stars are Gaia DR3 sources matched within 1 arcsec to SkyMapper DR4
 (south) or Pan-STARRS1 DR2 (north), point-like in that survey, with RUWE < 1.4, no Gaia source within 10 arcsec
-brighter than 3 mag fainter than the star itself, and within 1.0 mag of the white dwarf's catalogue magnitude in the
-plate's band (widened to 1.5 mag if fewer than 12 stars qualify). Bands: blue plates (O, J) and Quick V to g, red
+brighter than 3 mag fainter than the star itself, and within 1.0 mag and 0.5 mag in colour of the white dwarf's
+Gaia-predicted magnitude and colour in the plate's band. If fewer than 15 stars qualify, the window widens in steps
+(1.0/0.8, 1.5/0.8, 1.5/any, 2.0/any mag) until 15 do. Bands: blue plates (O, J) and Quick V to g, red
 plates (E, F, R) to r, infrared plates (I, N) to i. The fit is band = a + b m + c colour (g-r for g and r, r-i for i),
 clipped at 3 sigma. The error is the standard deviation of the comparison stars' leave-one-out residuals. A second,
 independent calibration does the same with Gaia DR3 G and BP-RP in place of the survey band and colour.
 
-Expected brightness. (1) The white dwarf's own SkyMapper DR4 or PS1 mean PSF magnitude in the band. (2) The band
-magnitude predicted from its Gaia DR3 G and BP-RP, using a quadratic fit of (band - G) against BP-RP for the
-isolated point sources in the same field. dm = plate magnitude minus expected magnitude (1); positive means fainter,
-as for dG in the Gaia DR4 search.
+Expected brightness. (1) The band magnitude predicted from the white dwarf's Gaia DR3 G and BP-RP, using a quadratic
+fit of (band - G) against BP-RP for unreddened point sources near the Galactic poles (SkyMapper DR4 south, PS1 DR2
+north). (2) The white dwarf's own SkyMapper DR4 or PS1 mean PSF magnitude in the band, reported as dm_vs_catalogue.
+dm = plate magnitude minus expected magnitude (1); positive means fainter, as for dG in the Gaia DR4 search.
+
+Miss probability. p_all_plates_miss = (1 - f)^n_plates treats every plate as an independent look. The POSS-I O and E
+plates of each northern star were taken on the same night, so counting nights instead of plates raises the chance
+that all plates miss a Gaia-like dip from 0.76 to 0.80 (J1513+1840) and from 0.52 to 0.58 (J2239+6655).
 
 Detection. The flux noise is the standard deviation of aperture sums at 400 random places with no Gaia source within
 10 arcsec. A white dwarf with S/N < 3 is reported as an upper limit: the magnitude of a 3-sigma aperture sum through
