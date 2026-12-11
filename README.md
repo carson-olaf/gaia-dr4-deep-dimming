@@ -5,6 +5,8 @@ A multi-band (`G`, `BP`, `RP`) search across **121,188 white dwarfs** (`4,220` m
 ![Independent Ground-Based DECam and SkyMapper DR4 Confirmation](figures/silver_multitelescope_confirmation.png)
 *Independent ground-based confirmation (`figures/silver_multitelescope_confirmation.png`) for three of the four Silver-tier candidates. Left: Gaia DR4 `G/BP/RP` overlaid with DECam differential `g/r/i` aperture photometry (baseline scatter in quadrature) and SkyMapper DR4 `g`. Right: matched `44" × 44"` North-up/East-left DECam cutouts (`target DQ = 0`) scaled to local Gaia DR3 comparison stars, showing baseline (middle) vs. dip (right). All-four Gaia DR4 light curves: [`figures/silver4_wd_lightcurves.png`](figures/silver4_wd_lightcurves.png).*
 
+**Archival plates (1950–1995):** [`plates/`](plates/README.md) measures all four white dwarfs on 18 UK Schmidt, POSS-I, Quick-V and POSS-II plates (DSS). There is no deep dimming on any plate, but the sparse cadence cannot exclude recurring Gaia-like dips.
+
 ---
 
 ## Silver-Tier White-Dwarf Candidates (`N = 4`)
