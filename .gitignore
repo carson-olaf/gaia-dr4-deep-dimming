@@ -4,3 +4,6 @@ __pycache__/
 *.egg-info/
 .DS_Store
 data/
+
+# DSS cutouts and catalogue caches for the plate check (DSS images are CC BY-NC-SA 4.0)
+plates/dss/
